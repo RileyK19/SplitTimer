@@ -1,0 +1,15 @@
+tracks/{trackId}
+  - name: string
+  - created_at: timestamp
+  - splits: [{ id, name, order }]  ← subcollection or array, array is fine here
+
+runs/{runId}
+  - track_id: string
+  - user_name: string
+  - started_at: timestamp
+  - ended_at: timestamp
+
+splits/{splitId}
+  - run_id: string
+  - split_def_id: string
+  - split_at: timestamp
